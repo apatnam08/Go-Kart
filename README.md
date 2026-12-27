@@ -3,5 +3,5 @@ An ongoing custom go-kart powered by a 212cc gasoline engine, featuring an EMT c
 
 
 <p align="center">
-  <img src=".github/images/4. Completed Drivetrain.png" width="600">
+  <img src=".github/images/4. Completed Drivetrain.jpeg" width="600">
 </p>
