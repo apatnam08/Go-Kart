@@ -23,7 +23,7 @@ Established the seating position, steering rod placement, and overall layout.
 ### 3. Engine and Drivetrain Integration
 <p align="center">
   <img src=".github/images/4. Completed Drivetrain.jpeg" width="300">
-  <img src=".github/images/4. Completed Drivetrain 2.jpeg" width="300"
+  <img src=".github/images/4. Completed Drivetrain 2.jpeg" width="300">
 </p>
 Integrated a 212cc gasoline engine with a centrifugal clutch, chain, sprocket, brake, and live rear axle to transfer power from the engine to the rear wheels.
 
