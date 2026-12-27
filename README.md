@@ -29,7 +29,7 @@ Integrated a 212cc gasoline engine with a centrifugal clutch, chain, sprocket, b
 
 ### 4. Steering System Revision
 <p align="center">
-  <img src=".github/images/5. New Steering Linkage.jpeg" width="350">
+  <img src=".github/images/5. New Steering Linkage.jpeg" width="300">
 </p>
 After the initial assembly, we prepared a revised mechanical steering linkage to replace the original steering mechanism.
 
