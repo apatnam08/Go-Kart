@@ -15,7 +15,7 @@ Constructed the initial chassis by bending, cutting, and assembling EMT conduit 
 
 ### 2. Initial Prototyping and Frame Assembly
 <p align="center">
-  <img src=".github/images/2. Early Prototype.jpe g"width="300">
+  <img src=".github/images/2. Early Prototype.jpeg"width="300">
   <img src=".github/images/3. Frame Assembly.jpeg" width="300">
 </p>
 Established the seating position, steering rod placement, and overall layout.
