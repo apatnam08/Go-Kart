@@ -17,10 +17,6 @@ Established the seating position, steering rod placement, and overall layout.
 
 <table align="center">
   <tr>
-    <th>Initial Prototype</th>
-    <th>Frame Assembly</th>
-  </tr>
-  <tr>
     <td><img src=".github/images/2. Early Prototype.jpeg" width="300"></td>
     <td><img src=".github/images/3. Frame Assembly.jpeg" width="300"></td>
   </tr>
@@ -31,10 +27,6 @@ Established the seating position, steering rod placement, and overall layout.
 Integrated a 212cc gasoline engine with a centrifugal clutch, chain, sprocket, brake, and live rear axle to transfer power from the engine to the rear wheels.
 
 <table align="center">
-  <tr>
-    <th>Initial Prototype</th>
-    <th>Frame Assembly</th>
-  </tr>
   <tr>
     <td><img src=".github/images/4. Completed Drivetrain.jpeg" width="300"></td>
     <td><img src=".github/images/4. Completed Drivetrain 2.jpeg" width="300"></td>
