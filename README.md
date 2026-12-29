@@ -25,7 +25,7 @@ Established the seating position, steering rod placement, and overall layout.
   <img src=".github/images/4. Completed Drivetrain.jpeg" width="350">
   <img src=".github/images/4. Completed Drivetrain 2.jpeg" width="350">
 </p>
-Integrated a 212cc gasoline engine with a centrifugal clutch, chain, sprocket, brake, and live rear axle to transfer power from the engine to the rear wheels.
+Integrated a 212cc gasoline engine, centrifugal clutch, chain, sprocket, brake, and live rear axle to give power to the rear wheels.
 
 ### 4. Steering System Revision
 <p align="center">
@@ -38,8 +38,8 @@ Custom components were modeled using Autodesk Fusion 360 to help with mechanical
 
 ## Future Development
 The project is currently in development, with planned improvements including:
-- Integration of the revised steering linkage.
-- Reinforcement of chassis connections with welded joints.
+- Integration of the new steering linkage.
+- Reinforcement of chassis connections with welding.
 - Assessment of structural integrity and driving performance.
 
 ## Tools
