@@ -18,7 +18,7 @@ Constructed the initial chassis by bending, cutting, and assembling EMT conduit 
   <img src=".github/images/2. Early Prototype.jpeg"width="350">
   <img src=".github/images/3. Frame Assembly.jpeg" width="350">
 </p>
-Established the seating position, steering rod placement, and overall layout.
+Tested different seating positions and steering configurations.
 
 ### 3. Engine and Drivetrain Integration
 <p align="center">
@@ -31,16 +31,16 @@ Integrated a 212cc gasoline engine, centrifugal clutch, chain, sprocket, brake, 
 <p align="center">
   <img src=".github/images/5. New Steering Linkage.jpeg" width="300">
 </p>
-After the initial assembly, we prepared a revised mechanical steering linkage to replace the original steering mechanism.
+After the initial assembly, we prepared a new mechanical steering linkage to replace the original steering mechanism.
 
 ## CAD Models
-Custom components were modeled using Autodesk Fusion 360 to help with mechanical prototyping and assembly.
+Custom components were modeled using Autodesk Fusion 360 to help with prototyping and assembly.
 
 ## Future Development
 The project is currently in development, with planned improvements including:
 - Integration of the new steering linkage.
 - Reinforcement of chassis connections with welding.
-- Assessment of structural integrity and driving performance.
+- Testing the chassis strength and driving performance.
 
 ## Tools
 Autodesk Fusion 360 · CAD Modeling · 3D Printing · EMT Fabrication · Mechanical Assembly · Drivetrain Integration
